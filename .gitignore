@@ -1,0 +1,21 @@
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtualenv
+.env
+venv/
+
+# Logs
+*.log
+
+# Sensitive files
+.env.local
+
+# VSCode
+.vscode/
